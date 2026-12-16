@@ -1,0 +1,108 @@
+{
+  "Generators": {
+    "Generator": {
+      "Name": "煤炭发电机 (Coal Generator)",
+      "Enabled": true,
+      "PowerWatts": 1200,
+      "Inputs": {
+        "Coal": 2000
+      },
+      "Outputs": {
+        "CarbonDioxide": 40
+      }
+    },
+    "WoodGasGenerator": {
+      "Name": "木料燃烧器 (Wood Burner)",
+      "Enabled": true,
+      "PowerWatts": 600,
+      "Inputs": {
+        "WoodLog": 2400
+      },
+      "Outputs": {
+        "CarbonDioxide": 340
+      }
+    },
+    "PeatGenerator": {
+      "Name": "泥炭燃烧器 (Peat Burner, 史前行星包 DLC)",
+      "Enabled": true,
+      "PowerWatts": 960,
+      "Inputs": {
+        "Peat": 2000
+      },
+      "Outputs": {
+        "CarbonDioxide": 80,
+        "DirtyWater": 400
+      }
+    },
+    "HydrogenGenerator": {
+      "Name": "氢气发电机 (Hydrogen Generator)",
+      "Enabled": true,
+      "PowerWatts": 1600,
+      "Inputs": {
+        "Hydrogen": 200
+      },
+      "Outputs": {}
+    },
+    "MethaneGenerator": {
+      "Name": "天然气发电机 (Natural Gas Generator)",
+      "Enabled": true,
+      "PowerWatts": 1600,
+      "Inputs": {
+        "Methane": 180
+      },
+      "Outputs": {
+        "DirtyWater": 135,
+        "CarbonDioxide": 45
+      }
+    },
+    "PetroleumGenerator": {
+      "Name": "石油发电机 (Petroleum Generator)",
+      "Enabled": true,
+      "PowerWatts": 4000,
+      "Inputs": {
+        "CombustibleLiquid": 4000
+      },
+      "Outputs": {
+        "CarbonDioxide": 1000,
+        "DirtyWater": 1500
+      }
+    },
+    "ManualGenerator": {
+      "Name": "人力发电机 (Manual Generator)",
+      "Enabled": true,
+      "PowerWatts": 800,
+      "Inputs": {},
+      "Outputs": {}
+    },
+    "SolarPanel": {
+      "Name": "太阳能板 (Solar Panel, 最大发电功率)",
+      "Enabled": true,
+      "PowerWatts": 760,
+      "Inputs": {},
+      "Outputs": {}
+    },
+    "SteamTurbine2": {
+      "Name": "蒸汽涡轮机 (Steam Turbine, 最大发电功率与蒸汽吸入速率)",
+      "Enabled": true,
+      "PowerWatts": 1700,
+      "Inputs": {
+        "Steam": 4000
+      },
+      "Outputs": {}
+    },
+    "ElectrobankDischarger": {
+      "Name": "紧凑型移动电源放电器 (Compact Discharger, 仿生增幅包 DLC)",
+      "Enabled": true,
+      "PowerWatts": 120,
+      "Inputs": {},
+      "Outputs": {}
+    },
+    "LargeElectrobankDischarger": {
+      "Name": "大型移动电源放电器 (Large Discharger, 仿生增幅包 DLC)",
+      "Enabled": true,
+      "PowerWatts": 960,
+      "Inputs": {},
+      "Outputs": {}
+    }
+  }
+}

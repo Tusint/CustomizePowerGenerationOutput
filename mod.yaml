@@ -1,0 +1,3 @@
+title: "Customize Power Generation Output"
+description: "通过 config.json 分别调节每个发电建筑的发电功率(W)、燃料消耗(g/s)与副产物排放(g/s)。\nAuthor: Tusint"
+staticID: "CustomizePowerGenerationOutput"
